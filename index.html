@@ -13,8 +13,22 @@
     (also called the Sydney Opera House effect) is an optical illusion where walking
     toward a huge, faraway building makes it look like it is <b>shrinking</b>.
   </p>
+  <canvas id="canvas" width="500" height="300"></canvas>
 
-  <h2>Why does it happen?</h2>
+  <p>
+    Walk closer:
+    <input type="range" id="slider" min="0" max="7" step="0.1" value="0">
+  </p>
+
+  <p>
+    <label>
+      <input type="checkbox" id="hideWall"> Hide doorway
+    </label>
+  </p>
+
+  <p id="info"></p>
+
+  <h2>Why does this happen?</h2>
   <p>
     The trick only works when you look at the faraway object through a nearby frame,
     like a doorway, hallway, or window.
@@ -33,5 +47,12 @@
     Because the faraway building suddenly takes up a much smaller part of the doorway,
     your brain compares the two and gets tricked into thinking the building shrank.
   </p>
+
+  <h2>In Real Life</h2>
+  <img src="diagram.png" alt="The Sydney Opera House">
+  <p class="caption">
+  </p>
+
+  <script src="script.js"></script>
 </body>
 </html>
